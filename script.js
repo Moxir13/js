@@ -1,0 +1,7 @@
+prompt("ismingizni  kiriting")
+prompt("familyangizni kiriting")
+prompt("yoshingiz")
+prompt("turar joyingiz")
+prompt("telefon raqamingiz")
+prompt("sizning elektron pochtangiz")
+prompt("ota-onangizni telefon raqamlari")
